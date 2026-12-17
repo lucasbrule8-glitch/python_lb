@@ -10,13 +10,13 @@ else :
 
 
 batterie = float(input("votre batterie en % : "))
-if batterie > 80 :
+if batterie >= 80 :
     print("pleine")
-elif batterie > 30 :
+elif batterie >= 30 :
     print("moyenne")
-elif batterie > 10 :
+elif batterie >= 10 :
     print("faible")
-elif batterie > 0 :
+elif batterie >= 0 :
     print("critique")    
 else :
     print("Valeur invalide")
