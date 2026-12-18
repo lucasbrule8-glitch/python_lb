@@ -44,7 +44,7 @@ while score_joueur < 3 or score_ordi < 3:
         print("votre choix :", choix3)
 
     print("l'ordinateur a pris aléatoirement :", ordi)
-    sleep(2)
+    sleep(1)
 
     if choix == ordi:
         print("Après un long combat, c'est une égalité.")
@@ -76,7 +76,9 @@ while score_joueur < 3 or score_ordi < 3:
     sleep(2)
     
     print("Votre score est de", score_joueur, "Et  le score de l'ordi est de", score_ordi)
-    
+
+    sleep(1)
+
     print("Plus que", (3 - score_joueur)," points avant de gagner, et", (3 - score_ordi), "points avant la défaite.")
     
     sleep(1)
