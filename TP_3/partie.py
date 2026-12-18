@@ -21,7 +21,7 @@ while not 100 >= humidité >= 0:
 from random import *
 nombre = randint(1, 50)
 guess = int(input("votre guess : "))
-essai = 0
+essai = 1
 while guess != nombre:
     if guess < nombre:
         print("plus haut")
@@ -30,4 +30,24 @@ while guess != nombre:
     essai += 1
     guess = int(input("votre guess : "))
 print("bravo ! En", essai, "essais")
+# %%
+temperature = float(input("votre temperature en °C"))
+max = temperature
+min = temperature
+moyenne = temperature
+for i in range(4):
+    temperature = float(input("votre temperature en °C"))
+    if temperature < min:
+        min = temperature
+    if temperature > max:
+        max = temperature
+    moyenne += temperature
+print("la moyenne est de", moyenne / 5 , "°C", "votre temperature min est de", min ,"°C", "votre temperature max est de", max, "°C")
+
+
+# %%
+entier = int(input("votre entier est"))
+for i in range(entier):
+    if entier % (entier - i) == 0:
+        print((entier - i), "est un diviseur.")
 # %%
